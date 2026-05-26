@@ -55,7 +55,7 @@ shared references = 共用判断标准
 - `shared-references/mindmap-logic-rules.md`：画前 3 步、结构检查 4 原则、6 种常用归类结构。
 - `shared-references/integration-points.md`：与 Markdown/Mermaid、团队文档、项目管理、内容生产、读书学习的通用融合方式。
 
-Codex 中如果子 skill 已被安装为顶层 skill，也可以直接触发同名 skill。
+如果子 skill 已被安装为顶层 skill，也可以直接触发同名 skill。
 
 ## 输出原则
 

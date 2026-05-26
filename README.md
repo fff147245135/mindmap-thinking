@@ -1,6 +1,6 @@
 # mindmap-thinking
 
-一组用于“先想清楚，再画思维导图”的 Codex/Agent skills。
+一组用于“先想清楚，再画思维导图”的 AI Agent skills。
 
 这不是单纯把文字缩成树状列表的工具，而是把思维导图当作结构化思考方法使用：先明确中心主题，再选择基础框架，发散信息，结构化梳理，检查逻辑，最后输出为 Markdown、Mermaid mindmap/flowchart，或同步到飞书文档。
 
@@ -10,7 +10,7 @@
 - 有一堆会议、课程、书籍、项目材料，需要整理成清晰结构。
 - 导图看起来很满，但逻辑混乱、分支重叠、层级不清。
 - 需要把项目复盘、工作汇报、读书笔记、活动方案做成可展示导图。
-- 希望把 Mermaid 思维导图放进飞书，并渲染成图形/画板块。
+- 希望直接让 AI 画流程图（思维导图）并且放到飞书文档。
 
 ## Skill 结构
 
@@ -150,7 +150,7 @@ mindmap
 
 ## 安装
 
-复制整个目录到你的 Codex/Agent skills 目录：
+复制整个目录到你的 AI Agent skills 目录：
 
 ```bash
 cp -R mindmap-thinking ~/.agents/skills/
