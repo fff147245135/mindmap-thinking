@@ -8,7 +8,7 @@ metadata:
 
 # Mindmap Thinking
 
-这是思维导图方法的主入口，设计思路参考 `cheat-on-content`：
+这是思维导图方法的主入口，采用“主入口路由 + 子 skills + 共享参考”的结构：
 
 ```text
 主 skill = 总协议 + 路由器
@@ -53,7 +53,7 @@ shared references = 共用判断标准
 ## 共享参考
 
 - `shared-references/mindmap-logic-rules.md`：画前 3 步、结构检查 4 原则、6 种常用归类结构。
-- `shared-references/integration-points.md`：与飞书 Mermaid、短剧多 Agent、IP 自媒体、cheat-on-content 的融合方式。
+- `shared-references/integration-points.md`：与 Markdown/Mermaid、团队文档、项目管理、内容生产、读书学习的通用融合方式。
 
 Codex 中如果子 skill 已被安装为顶层 skill，也可以直接触发同名 skill。
 

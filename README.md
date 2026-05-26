@@ -120,17 +120,17 @@ mindmap-thinking/
 
 本仓库不复制书中长段原文，只保留可执行的方法框架。
 
-## 可融合系统
+## 可接入场景
 
 见 `shared-references/integration-points.md`。
 
 当前设计可接入：
 
-- 飞书 Mermaid 渲染流程
-- 短剧多 Agent 系统
-- IP 自媒体系统
-- cheat-on-content 的打分/预测/复盘/rubric 升级闭环
-- 读书/课程学习沉淀
+- Markdown / Mermaid 文档发布流程
+- 飞书、知识库、团队文档等图文沉淀场景
+- 项目复盘、工作汇报、会议协作
+- 内容策划、文章结构、脚本结构等内容生产场景
+- 读书笔记、课程笔记、知识整理场景
 
 ## 示例：输出 Mermaid 思维导图
 
@@ -165,4 +165,3 @@ cp -R mindmap-thinking ~/.agents/skills/
 - 不把多个分类标准混在同一层级。
 - 不在中心主题不清时硬画图。
 - 输出要能服务判断、表达、执行或沉淀。
-
